@@ -26,11 +26,13 @@ _-> e.g left sensor has hit the edge_
 
 * ACC & Gyro sensor report:   
 `{"sensor":"acc_gyro","time","2000/1/1:4:28:32"},"data":[1,2,3,4,5,6]}`   
-_-> e.g. ax=1,ay=2,az=3,gx=4,gy=5,gz=6_
+_-> e.g. ax=1,ay=2,az=3,gx=4,gy=5,gz=6_    
+[more info about mpu6050:](http://www.i2cdevlib.com/devices/mpu6050#source)
 
 * Magneto (Compass) sensor report:   
 `{"sensor":"magneto","time","2000/1/1:4:28:32"},"data":[1,2,3]}`   
-_-> e.g. mx=1, my=2, mz=3_ 
+_-> e.g. mx=1, my=2, mz=3_    
+[more info about HMC5883L:](https://www.adafruit.com/datasheets/HMC5883L_3-Axis_Digital_Compass_IC.pdf)
 
 **Downlink to control the device:**  
 
