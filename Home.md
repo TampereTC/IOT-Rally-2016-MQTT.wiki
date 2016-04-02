@@ -45,8 +45,8 @@ _As an input value the relative definition of the used power range 0-100% which 
 Note that PWM operating range will be depending on several factors like capacity of batteries, overall system load, etc. And finally each of the droid setup is different. Each of the devices are unique and requires case-by-case fine tunings._   
  `{"command":"drive","mdata":[100,100,500]}`_-> drive forward with 100% power:_     
 `{"command":"drive","mdata":[-100,-100,500]}`_-> drive backward with 100% power:_    
-`{"command":"drive","mdata":[100,-100,500]}`_-> turn right, direction forward with 100% power:_    
-`{"command":"drive","mdata":[-100,100,500]}`_-> turn left, direction forward with 100% power:_    
+`{"command":"drive","mdata":[100,-100,500]}`_-> turn right with 100% power:_    
+`{"command":"drive","mdata":[-100,100,500]}`_-> turn left with 100% power:_    
 `{"command":"drive","mdata":[0,0,]}`_-> full stop:_    
 
 **JSON string format description:**    
