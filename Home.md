@@ -11,30 +11,31 @@ Arduino is sending json formated reports to the esp unit and receiving the json 
 
 ### Examples of json string formats and usage:    
 
-**Downlink for sensor data: **  
+**Uplink for sensor data: **  
+
 * DHT 11 sensor report:    
 `{"sensor":"temp_hum","time","2000/1/1:4:28:32"},"data":[22.00,36.00]}`    
 _-> e.g. 1st part of data is temperature 22°C and 2nd part humidity 36_   
 
 * RFID sensor report:   
-`{"sensor":"rfid"},"data":["99178202247"]}`    
-_-> e.g RFID card NUID number:_    
+`{"sensor":"rfid"},"data":[99178202247]}`    
+_-> e.g RFID card NUID number_    
 
 * Distance sensor report:   
 `{"sensor":"distance","time":"2000/1/1:4:28:32","data":[20]}`    
-_-> e.g 20 cm distance has measured:_    
+_-> e.g 20 cm distance has measured_    
 
 * Edge sensor report:   
 `{"sensor":"edge","time":"2000/1/1:4:28:32","data":[1,0]}`   
-_-> e.g left sensor has hit the edge:_     
+_-> e.g left sensor has hit the edge_     
 
 * ACC & Gyro sensor report:   
 `{"sensor":"acc_gyro","time","2000/1/1:4:28:32"},"data":[1,2,3,4,5,6]}`   
-_-> e.g. ax=1,ay=2,az=3,gx=4,gy=5,gz=6
+_-> e.g. ax=1,ay=2,az=3,gx=4,gy=5,gz=6_
 
 * Magneto (Compass) sensor report:   
 `{"sensor":"magneto","time","2000/1/1:4:28:32"},"data":[1,2,3]}`   
-_-> e.g. mx=1, my=2, mz=3 
+_-> e.g. mx=1, my=2, mz=3_ 
 
 **Downlink to control the device:**  
 
