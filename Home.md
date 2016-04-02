@@ -40,9 +40,10 @@ _-> e.g pin 12 is _on, not blinking:_
 `{"command":"lights","data":[12,1,500]}`    
 _-> e.g pin 12 is _on, blinking with 500 ms delay:_    
 
-* Driving functionality:   
+* Driving functionality:    
 _As an input value the relative definition of the used power range 0-100% which is converted to the corresponding PWM range 75-255. In theory the PWM range is 0-255. However in practice with this setup the operating range will be around 75-255 PWM. Formula: "PWM value to Motor driver" = "Min PWM" + (("Max PWM" - "Min PWM")/100))* Power%)   Driving direction can be defined by +/- values. Value (+) -> forward and Value(-) -> backward 
-Note that PWM operating range will be depending on several factors like capacity of batteries, overall system load, etc. And finally each of the droid setup is different. Each of the devices are unique and requires case-by-case fine tunings._   
+Note that PWM operating range will be depending on several factors like capacity of batteries, overall system load, etc. And finally each of the droid setup is different. Each of the devices are unique and requires case-by-case fine tunings._
+   
  `{"command":"drive","mdata":[100,100,500]}`_-> drive forward with 100% power:_     
 `{"command":"drive","mdata":[-100,-100,500]}`_-> drive backward with 100% power:_    
 `{"command":"drive","mdata":[100,-100,500]}`_-> turn right with 100% power:_    
@@ -73,7 +74,7 @@ _Controlling mobility:_
 
 ### 1.2 MQTT interface
 
-This robot is a Genuine IOT device with large set of sensors. Arduino Mega2560 microcontroller board is managing the sensor interfaces and logic of the device main functions. Internet access is based on the ESP8266 Wifi-bridge chipset. Arduino is connected to ESP unit via serial communication port. Communication with the cloud server is takes place via a bi-directional MQTT protocol. 
+Internet access is based on the ESP8266 Wifi-bridge chipset. Arduino is connected to ESP unit via serial communication port. Communication with the cloud server is takes place via a bi-directional MQTT protocol. 
 
 The robot is act as a MQTT client and the corresponding MQTT broker is located on the cloud server. 
 * Sending the sensor data by publishing the topics: `iot-uplink` to the MQTT broker 
