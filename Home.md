@@ -85,6 +85,8 @@ _Controlling mobility:_
 
 This MQTT interface in this setup is located on the esp-wifi unit. The hardware is based on model esp8266-01. The esp firmware is powered by the [esp-link](https://github.com/jeelabs/esp-link). Arduino is using ELClient library with communication of MQTT client on ESP8266 unit.
 
+Note: In order to use this version then updates for esp-link SW is required as well, Release 2.2 beta2 or later. https://github.com/jeelabs/esp-link/releases.
+
 **IOT-uplink: Publishing the sensor data to the mqtt broker**   
 
 * MQTT topic `iot-uplink` is defined to publish the sensor data to the mqtt broker where the other mqtt client could subscribe the events.  
