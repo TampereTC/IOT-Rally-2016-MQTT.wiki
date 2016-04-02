@@ -1,7 +1,7 @@
 # Welcome to the IOT-Rally-2016-MQTT wiki!
 
 ## 1. Interfaces
-### 1.1 Arduino Mega2560 - esp8266 serial bridge 
+### 1.1 json string format 
 
 ### Examples of json string formats and usage:    
 
@@ -50,7 +50,7 @@ Note that PWM operating range will be depending on several factors like capacity
 `{"command":"drive","mdata":[-100,100,500]}`_-> turn left with 100% power:_    
 `{"command":"drive","mdata":[0,0,]}`_-> full stop:_    
 
-**JSON string format description:**    
+**JSON data format description:**    
 
 * Sensor data formats:    
 _DHT11 reports:_    
