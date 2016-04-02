@@ -3,12 +3,6 @@
 ## 1. Interfaces
 ### 1.1 Arduino Mega2560 - esp8266 serial bridge 
 
-This robot is a Genuine IOT device with large set of sensors. Internet access is based on the ESP8266 Wifi-bridge chipset. Communication with the cloud server takes place via a bi-directional MQTT protocol. The robot is act as MQTT client and MQTT broker is located to the cloud server by publishing a sensor data to the cloud location and also subscribing control commands from MQTT broker.
-
-Communication between esp8266 and Arduino is based on UART serial port.
-Arduino Mega Serial1 (pins D18-19) are connected to esp UART serial port (pins UTXD-URXD). The communication bridge is bidirectional.
-Arduino is sending json formated reports to the esp unit and receiving the json formated data feed for robot controlling purposes.    
-
 ### Examples of json string formats and usage:    
 
 
@@ -83,14 +77,12 @@ _Controlling mobility:_
 
 ### 1.2 MQTT interface
 
-This MQTT interface in this setup is located on the esp-wifi unit. The hardware is based on model esp8266-01. The esp firmware is powered by the [esp-link](https://github.com/jeelabs/esp-link). Arduino is using ELClient library with communication of MQTT client on ESP8266 unit.
+This robot is a Genuine IOT device with large set of sensors. Arduino Mega2560 microcontroller board is managing the sensor interfaces and logic of the Droid functions. Internet access is based on the ESP8266 Wifi-bridge chipset. Arduino is connected to ESP unit via serial communication port. Communication with the cloud server is takes place via a bi-directional MQTT protocol. 
+
+The robot is act as a MQTT client and the corresponding MQTT broker is located on the cloud server. 
+* Sending the sensor data by publishing the topics: `iot-uplink` to the MQTT broker 
+* Receiving control commands from the MQTT broker by subscribing the topics: `iot-downlink`. 
+
+The esp firmware is powered by the [esp-link](https://github.com/jeelabs/esp-link). Arduino is using ELClient library with communication of MQTT client on ESP8266 unit.
 
 Note: In order to use this version then updates for esp-link SW is required as well, Release 2.2 beta2 or later. https://github.com/jeelabs/esp-link/releases.
-
-**IOT-uplink: Publishing the sensor data to the mqtt broker**   
-
-* MQTT topic `iot-uplink` is defined to publish the sensor data to the mqtt broker where the other mqtt client could subscribe the events.  
-
-**IOT-downlink: Subscribing the control commands from the mqtt broker**   
-
-* MQTT topic `iot-downlink` is defined to subscribe the control commands from the mqtt broker where the other mqtt client could publish the control commands.  
