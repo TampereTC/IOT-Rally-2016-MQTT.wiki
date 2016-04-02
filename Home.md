@@ -88,6 +88,6 @@ This MQTT interface in this setup is located on the esp-wifi unit. The hardware 
 
 * MQTT topic `iot-uplink` is defined to publish the sensor data to the mqtt broker where the other mqtt client could subscribe the events.  
 
-**IOT-downlink: Subscribing the sensor data from the mqtt broker**   
+**IOT-downlink: Subscribing the control commands from the mqtt broker**   
 
 * MQTT topic `iot-downlink` is defined to subscribe the control commands from the mqtt broker where the other mqtt client could publish the control commands.  
