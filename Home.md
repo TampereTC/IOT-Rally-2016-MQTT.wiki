@@ -77,7 +77,7 @@ _Controlling mobility:_
 
 ### 1.2 MQTT interface
 
-This robot is a Genuine IOT device with large set of sensors. Arduino Mega2560 microcontroller board is managing the sensor interfaces and logic of the Droid functions. Internet access is based on the ESP8266 Wifi-bridge chipset. Arduino is connected to ESP unit via serial communication port. Communication with the cloud server is takes place via a bi-directional MQTT protocol. 
+This robot is a Genuine IOT device with large set of sensors. Arduino Mega2560 microcontroller board is managing the sensor interfaces and logic of the device main functions. Internet access is based on the ESP8266 Wifi-bridge chipset. Arduino is connected to ESP unit via serial communication port. Communication with the cloud server is takes place via a bi-directional MQTT protocol. 
 
 The robot is act as a MQTT client and the corresponding MQTT broker is located on the cloud server. 
 * Sending the sensor data by publishing the topics: `iot-uplink` to the MQTT broker 
