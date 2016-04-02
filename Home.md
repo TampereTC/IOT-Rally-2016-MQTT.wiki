@@ -1,4 +1,4 @@
-# Welcome to the IoT-Ralli-2016!
+# Welcome to the IOT-Rally-2016-MQTT wiki!
 
 ## 1. Interfaces
 ### 1.1 Arduino Mega2560 - esp8266 serial bridge 
@@ -11,7 +11,8 @@ Arduino is sending json formated reports to the esp unit and receiving the json 
 
 ### Examples of json string formats and usage:    
 
-**Uplink for sensor data: **  
+
+**Uplink for sensor data:**  
 
 * DHT 11 sensor report:    
 `{"sensor":"temp_hum","time","2000/1/1:4:28:32"},"data":[22.00,36.00]}`    
@@ -52,8 +53,7 @@ _-> e.g json format:where course is forward, Power for both wheels is 100% and 5
 * More examples for robot mobility controlling:   
 _As an input value the relative definition of the used power range 0-100% which is converted to the corresponding PWM range 75-255. In theory the PWM range is 0-255. However in practice with this setup the operating range will be around 75-255 PWM. Formula: "PWM value to Motor driver" = "Min PWM" + (("Max PWM" - "Min PWM")/100))* Power%)   Driving direction can be defined by +/- values. Value (+) -> forward and Value(-) -> backward 
 Note that PWM operating range will be depending on several factors like capacity of batteries, overall system load, etc. And finally each of the droid setup is different. Each of the devices are unique and requires case-by-case fine tunings._   
- 
-`{"command":"drive","mdata":[100,100,500]}`_-> drive forward:_     
+ `{"command":"drive","mdata":[100,100,500]}`_-> drive forward:_     
 `{"command":"drive","mdata":[-100,-100,500]}`_-> drive backward:_    
 `{"command":"drive","mdata":[100,-100,500]}`_-> turn right, direction forward:_    
 `{"command":"drive","mdata":[-100,100,500]}`_-> turn left, direction forward:_    
