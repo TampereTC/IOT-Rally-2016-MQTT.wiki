@@ -10,7 +10,7 @@
 
 * DHT 11 sensor report:    
 `{"sensor":"temp_hum","time","2000/1/1:4:28:32"},"data":[22.00,36.00]}`    
-_-> e.g. 1st part of data is temperature 22°C and 2nd part humidity 36_   
+_-> e.g. 1st part of data is temperature 22°C and 2nd part humidity 36_    
 
 * RFID sensor report:   
 `{"sensor":"rfid"},"data":[99178202247]}`    
@@ -55,7 +55,7 @@ Note that PWM operating range will be depending on several factors like capacity
 
 * Sensor data formats:    
 _DHT11 reports:_    
-`{"sensor":"temp_hum","time":"[format YYYY/M/D:H:M:S]"},"data":[<integer: temperature celcius>,<integer: humidity>]}` 
+`{"sensor":"temp_hum","time":"[format YYYY/M/D:H:M:S]"},"data":[<integer: temperature celcius>,<integer: humidity>]}`    
 _RFID reports:_    
 `{"sensor":"rfid","data":["<string: DEC value>"]}`   
 _Edge reports:_     
