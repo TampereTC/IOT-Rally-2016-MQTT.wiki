@@ -47,8 +47,8 @@ Note that PWM operating range will be depending on several factors like capacity
    
  `{"command":"drive","mdata":[100,100,500]}`_-> drive forward with 100% power:_     
 `{"command":"drive","mdata":[-100,-100,500]}`_-> drive backward with 100% power:_    
-`{"command":"drive","mdata":[100,-100,500]}`_-> turn right with 100% power:_    
-`{"command":"drive","mdata":[-100,100,500]}`_-> turn left with 100% power:_    
+`{"command":"drive","mdata":[-100,100,500]}`_-> turn right with 100% power:_    
+`{"command":"drive","mdata":[100,-100,500]}`_-> turn left with 100% power:_    
 `{"command":"drive","mdata":[0,0,]}`_-> full stop:_    
 
 **JSON data format description:**    
