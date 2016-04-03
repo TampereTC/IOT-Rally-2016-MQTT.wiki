@@ -71,7 +71,7 @@ _Magneto (Compass) reports:_
 _Controlling lights:_    
 `{"command":"lights","data":[<integer: arduino pin nr>,<integer: on=1, off=0>,<integer: blinking interval delay ms]}`    
 _Controlling mobility:_    
-`{"command":"drive","mdata":[<integer: 1= forward, 2 = backward, 3 = turn right, 4 turn left, 0 = stop>,<integer: speed range 0-255 (recommeded range 100-255)>, <integer: driving period ms>]}`    
+`{"command":"drive","mdata":[<integer: left wheel power 0-100%, positive value forward and negative value backward>, <integer: right wheel power 0-100%, positive value forward and negative value backward>, <integer: driving period ms>]}`    
 
 ### 1.2 MQTT interface
 
