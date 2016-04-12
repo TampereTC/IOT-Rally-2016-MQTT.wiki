@@ -42,7 +42,7 @@ _-> e.g pin 12 is _on, not blinking:_
 _-> e.g pin 12 is _on, blinking with 500 ms delay:_    
 
 * Driving functionality:    
-_As an input value the relative definition of the used power range 0-100% which is converted to the corresponding PWM range 75-255. In theory the PWM range is 0-255. However in practice with this setup the operating range will be around 75-255 PWM. Formula: "PWM value to Motor driver" = "Min PWM" + (("Max PWM" - "Min PWM")/100))* Power%)   Driving direction can be defined by +/- values. Value (+) -> forward and Value(-) -> backward. Note that PWM operating range is depending on several factors, like capacity of batteries, overall system load and well... each of the droid setups are different. The droids are unique and requires fine tunings, case-by-case._
+_As an input value the relative definition of the used power range 0-100% which is converted to the corresponding PWM range 75-255. In theory the PWM range is 0-255. However in practice with this setup the operating range will be around 75-255 PWM. Formula: "PWM value to Motor driver" = "Min PWM" + (("Max PWM" - "Min PWM")/100))* Power%)   Driving direction can be defined by switching polarity value. Value (+) -> forward and Value(-) -> backward. Note that PWM operating range is depending on several factors, like capacity of batteries, overall system load and well... each of the droid setups are different. The droids are unique and requires fine tunings, case-by-case._
    
  `{"command":"drive","mdata":[100,100,500]}`_-> drive forward with 100% power, 500ms driving_     
 `{"command":"drive","mdata":[-100,-100,500]}`_-> drive backward with 100% power, 500ms driving_    
